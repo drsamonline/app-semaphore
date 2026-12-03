@@ -1,5 +1,11 @@
 # Semaphore
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-semaphore — Messaging that works when the internet is down." width="100%">
+</p>
+<!-- visual:end -->
+
 Messages and a pinned bulletin for a group. **A device that was away catches up in one sync** — in the
 original order.
 
