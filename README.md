@@ -70,6 +70,12 @@ node tests/ui-tests.js        # the page in jsdom — 20 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+84 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026. Four failed immediately: a non-host able to pin (3 failures),
 low-power allowing attachments (3), the catch-up dropping a message (11), a broken group starting empty (4).
 **Two survived the first run and both taught something:** ordering by *name* instead of time was equivalent on
